@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://homerunner.me"><img src="banner.svg" alt="Homerunner. The digital foundation under every home." width="100%"></a>
+  <a href="https://homerunner.me"><img src="banner.png" alt="Homerunner. The digital foundation under every home." width="100%"></a>
 </p>
 
 # Homerunner
