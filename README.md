@@ -9,15 +9,25 @@ A personal assistant for every home.
 
 Every home gets its own Homerunner: a Home File, a 3D model and an assistant you can simply chat with. The account belongs to the home, not to the person. When people move, the home keeps its history and the next resident starts with everything already in place. Residents move, houses stay.
 
-### 📱 Live on iPhone and Android
+### 📱 Live on iPhone, Android and WhatsApp
 
 <p>
-  <a href="https://apps.apple.com/app/id6822248804"><img src="https://homerunner.me/_home/media/app-store-badge-en.svg" alt="Download on the App Store" height="48"></a>
+  <a href="https://apps.apple.com/app/id6822248804"><img src="app-store-badge-en.png" alt="Download on the App Store" width="173" height="53"></a>
   &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=app.homerunner.android&pcampaignid=web_share"><img src="https://homerunner.me/_home/media/google-play-badge-en.svg" alt="Get it on Google Play" height="48"></a>
+  <a href="https://play.google.com/store/apps/details?id=app.homerunner.android&pcampaignid=web_share"><img src="google-play-badge-en.png" alt="Get it on Google Play" width="173" height="53"></a>
+  &nbsp;
+  <a href="https://wa.me/3197010265361?text=Hi%20Homerunner!%20Show%20me%20the%20demo"><img src="whatsapp-badge-en.png" alt="Meet Homerunner on WhatsApp" width="173" height="53"></a>
 </p>
 
-Scan your rooms, see your home in 3D and keep everything about it in one place. Also on the web at [homerunner.me](https://homerunner.me) and on WhatsApp.
+Scan your rooms, see your home in 3D and keep everything about it in one place. Also on the web at [homerunner.me](https://homerunner.me), or [meet Homerunner on WhatsApp](https://wa.me/3197010265361?text=Hi%20Homerunner!%20Show%20me%20the%20demo).
+
+### 🎨 See what your home can become
+
+**Scan with the app. Design online in minutes. Request quotes in seconds.**
+
+Try thousands of real samples on your own rooms: paint colours, fabrics, wallpaper textures, floors and window decorations. Pick a wall, a floor or a window and see it change in 3D. Happy with the look? Send one request and get quotes from local companies.
+
+**This is Homerunner, the AI for every home on earth.**
 
 ### Eight things your home can do
 
