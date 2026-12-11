@@ -68,7 +68,6 @@ One platform behind every channel: web, iPhone, Android and WhatsApp.
 - **3D from open data:** Dutch public building and address registers turn any address into a first 3D model
 - **Assistant:** a chat on WhatsApp and in the app that knows your home
 
-The full architecture map is at [homerunner.me/techstack](https://homerunner.me/techstack/).
 
 ### Good to know
 
