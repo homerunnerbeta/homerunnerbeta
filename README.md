@@ -53,7 +53,7 @@ Try thousands of real samples on your own rooms: paint colours, fabrics, wallpap
 
 ### Built solo, every day
 
-<img src="build.svg" alt="8,004 commits since October 8, 2026, with commits on every one of 71 days, built solo" width="100%">
+<img src="build-1217.svg" alt="8,004 commits since October 8, 2026, with commits on every one of 71 days, built solo" width="100%">
 
 Everything you see here, from the server and the 3D engine to the iPhone and Android apps, has been built by one founder with AI-assisted development: **8,004 commits since October 8, 2026**, with work shipped on every single day.
 
