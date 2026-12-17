@@ -53,9 +53,9 @@ Try thousands of real samples on your own rooms: paint colours, fabrics, wallpap
 
 ### Built solo, every day
 
-<img src="build.svg" alt="6,802 commits since October 8, 2026, with commits on every one of 65 days, built solo" width="100%">
+<img src="build.svg" alt="8,004 commits since October 8, 2026, with commits on every one of 71 days, built solo" width="100%">
 
-Everything you see here, from the server and the 3D engine to the iPhone and Android apps, has been built by one founder with AI-assisted development: **6,802 commits since October 8, 2026**, with work shipped on every single day.
+Everything you see here, from the server and the 3D engine to the iPhone and Android apps, has been built by one founder with AI-assisted development: **8,004 commits since October 8, 2026**, with work shipped on every single day.
 
 ### How it is built
 
@@ -77,4 +77,4 @@ One platform behind every channel: web, iPhone, Android and WhatsApp.
 
 **Contact:** [hello@homerunner.pro](mailto:hello@homerunner.pro)
 
-<sub>Homerunner is a trade name of Victoria Ventures B.V., The Hague. Commit count taken from all development branches on December 11, 2026.</sub>
+<sub>Homerunner is a trade name of Victoria Ventures B.V., The Hague. Commit count taken from all development branches on December 17, 2026.</sub>
